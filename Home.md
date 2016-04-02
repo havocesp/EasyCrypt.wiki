@@ -5,10 +5,10 @@
 Desarrollar una aplicación que permita el cifrado / descifrado de los datos personales del usuario de una manera simple y que además pueda ser usada en varios sistemas operativos y desde un dispositivo USB sin necesidad de instalación alguna.
 
 ## Algunas características
-* Fácil de usar, solo tienes que arrastrar los ficheros a cifrar / descifrar a una ventana, teclear la clave y hacer clic en un botón.
+* Fácil de usar, sólo tienes que arrastrar los ficheros a cifrar / descifrar a una ventana, teclear la clave y hacer clic en un botón.
 * Esta desarrollada con la idea de ser potable, así que, puedes llevarla siempre en tu disco duro o memoria USB.
 * El único requisito para que funcione es tener instalado .NET Framework en Windows y MonoDevelop en Linux
-* Es libre y gratuito, el código fuente esta disponible en el siguiente repositorio de GitHub: https://github.com/havocesp/EasyCrypt
+* Es libre y gratuito
 
 ## Datos técnicos
 * Desarrollada .NET C# 
@@ -23,3 +23,6 @@ Se aceptan y se agradecen donaciones en cualquiera de los siguientes sistemas de
 * Bitcoin: 13xJFGt3hHzZbwcGSewJjqevWLHP4v4E6o
 * Paypal: mediante envíos a danielumpierrezdelrio@gmail.com
 * Skrill: mediante envíos a danielumpierrezdelrio@gmail.com
+
+## Capturas
+![Sreenshot 01](http://danielumpierrez.es/wp-content/uploads/2016/04/EasyCrypt_01.png)
